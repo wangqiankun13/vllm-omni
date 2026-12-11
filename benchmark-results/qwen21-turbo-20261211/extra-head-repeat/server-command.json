@@ -1,0 +1,56 @@
+{
+  "command": [
+    "<REPO>/.venv/bin/python",
+    "-m",
+    "vllm_omni.entrypoints.cli.main",
+    "serve",
+    "<MODEL_DIR>",
+    "--omni",
+    "--served-model-name",
+    "Qwen/Qwen-Image-2.1-Turbo",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18161",
+    "--stage-init-timeout",
+    "600",
+    "--init-timeout",
+    "900",
+    "--max-num-seqs",
+    "1",
+    "--no-enable-cuda-graph-decode",
+    "--vae-fast-path",
+    "channels_last",
+    "--diffusion-attention-backend",
+    "FLASH_ATTN"
+  ],
+  "options": {
+    "name": "head_r2",
+    "config_revision": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+    "tiling": "both",
+    "opt": "",
+    "n1": 20,
+    "n8": 160,
+    "cases": [
+      "t2i_c1",
+      "edit_c1",
+      "t2i_c8",
+      "edit_c8"
+    ],
+    "no_perf": false,
+    "no_quality": false,
+    "capture": false,
+    "stress": true,
+    "no_profiler": false,
+    "causal": false,
+    "compile_static": false,
+    "compile_full": false,
+    "rope_eager": false,
+    "fa3": false,
+    "max_num_seqs": 1,
+    "vae_fast_path": "lossless"
+  },
+  "env": {
+    "PYTHONPATH": "<ARTIFACT_DIR>/fa3-candidate:<REPO>"
+  }
+}

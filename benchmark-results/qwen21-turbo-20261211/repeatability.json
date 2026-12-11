@@ -1,0 +1,38 @@
+[
+  {
+    "run": "base_r1",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  },
+  {
+    "run": "base_r2",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  },
+  {
+    "run": "core_r1",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  },
+  {
+    "run": "core_r2",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  },
+  {
+    "run": "head_r1",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  },
+  {
+    "run": "head_r2",
+    "total": 64,
+    "repeat_and_concurrent": 48,
+    "exact": 48
+  }
+]

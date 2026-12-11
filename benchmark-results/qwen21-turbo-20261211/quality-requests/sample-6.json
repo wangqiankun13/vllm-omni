@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen-Image-2.1-Turbo",
+  "n": 1,
+  "size": "1024x1024",
+  "seed": 48,
+  "true_cfg_scale": 1.0,
+  "response_format": "b64_json",
+  "output_format": "png",
+  "generator_device": "cpu",
+  "prompt": "A cozy bookstore with wooden shelves and a reading chair, warm indoor light."
+}

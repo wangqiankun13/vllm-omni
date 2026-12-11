@@ -1,0 +1,22 @@
+[
+  {
+    "excluded_run": "excluded-core_r2-isolation-20261211T081257Z",
+    "reason": "Isolation monitor detected a foreign GPU process during server startup; no measured or quality requests completed",
+    "original_queue_name": "core_r2",
+    "restart_gpu_id": 0,
+    "preserved_lease": "lease-20261211T072556Z"
+  },
+  {
+    "excluded_run": "excluded-core_r2-signal-20261211T090011Z",
+    "original_queue_name": "core_r2",
+    "retry_kind": "clean_exit_before_ready",
+    "reason": "Startup interrupted through the vLLM SIGINT/SIGTERM shutdown handler; server exited0 before readiness; signal sender unknown. No model exception, OOM, measured results or quality requests recorded."
+  },
+  {
+    "run": "extra-repeat/head_r2",
+    "reason": "Clean additional head measurement retained separately; selection of the paired head run is based only on the allocated physical GPU",
+    "successful_timed_requests": 360,
+    "quality_images": 64,
+    "included_in_balanced_aggregate": false
+  }
+]

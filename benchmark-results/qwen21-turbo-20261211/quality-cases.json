@@ -1,0 +1,66 @@
+[
+  {
+    "kind": "t2i",
+    "prompt": "A red ceramic teapot on a wooden table beside a window, soft morning light."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Change the large red container to blue, keeping the cat, its clothes, and the white background unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A small glass vase with three yellow flowers on a plain white table, studio photograph."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Add a small yellow flower in the lower left corner, keeping all other details unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A mountain lake reflecting snowy peaks beneath a clear blue sky, realistic landscape photograph."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Change the background to light gray, keeping the cat, clothes, and container unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A cozy bookstore with wooden shelves and a reading chair, warm indoor light."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Add a small white star to the front of the red container, keeping everything else unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A friendly small robot gardening among flowers, watercolor illustration."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Change the large red container to green, keeping its shape and all other objects unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A city street after rain at night, colorful reflections, realistic photograph."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Add a small blue ball in the lower right corner, keeping the cat and container unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "Three wooden cubes stacked beside a green glass bottle on a white background."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Make the clothing yellow, keeping the cat, container, and background unchanged."
+  },
+  {
+    "kind": "t2i",
+    "prompt": "A small cafe storefront with a clearly readable sign that says OPEN, daylight photograph."
+  },
+  {
+    "kind": "edit",
+    "prompt": "Add a soft shadow beneath the container, preserving the cat, clothes, colors, and composition."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "revision": "cfe63d3c8acc04c9900fbb3fca1b8404f8174cfe",
+  "serve_args": {
+    "max-num-seqs": 1,
+    "no-enable-cuda-graph-decode": true
+  }
+}

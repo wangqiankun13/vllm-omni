@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-11T08:24:00Z",
+  "head": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+  "base": "a557b9b18a3b1690ec0472fedfcc6ae4de60d5c2",
+  "mergeable": true,
+  "mergeable_state": "blocked",
+  "draft": true,
+  "checks": [
+    {
+      "name": "Build Wheel",
+      "conclusion": "success"
+    },
+    {
+      "name": "pre-commit",
+      "conclusion": "success"
+    },
+    {
+      "name": "CodeQL Advanced",
+      "conclusion": "success"
+    },
+    {
+      "name": "Read the Docs",
+      "conclusion": "success",
+      "url": "https://vllm--12036.org.readthedocs.build/projects/vllm-omni/en/12036/"
+    }
+  ],
+  "scope": "GitHub workflow and documentation checks only; H100 performance CI was not validated by this query"
+}

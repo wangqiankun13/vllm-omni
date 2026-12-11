@@ -1,0 +1,30 @@
+{
+  "target": "c5805fe05acd7813421cfd3f7a886d1e0421367d",
+  "merge_base": "da386ddd4ff305a6338dbe070acd82c567bf4268",
+  "head": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+  "score": 83,
+  "findings": [],
+  "ratings": {
+    "scope_and_intent": 3,
+    "correctness_and_safety": 3,
+    "validation": 2,
+    "claim_evidence": 2,
+    "simplicity": 3
+  },
+  "summary": "No blocking code/configuration findings. Two paired local L20X rounds support the bounded performance and repeatability claims. Standard H100 CI, broader editing coverage and formal semantic quality acceptance remain outstanding. Grouped commits do not isolate each feature or stage contribution.",
+  "audited": {
+    "native_pngs": 448,
+    "balanced_timed_successes": 2160,
+    "extra_timed_successes": 360,
+    "within_run_exact": 288,
+    "cross_round_exact": 48,
+    "published_manifest_files": 244
+  },
+  "reviewed_content_sha256": {
+    "pr-body-final.md": "3884c3b0579538e50516ce8b2da74b0c2e836b38e1407f514f72c10671ed2449",
+    "published-evidence/README.md": "c2beb1cce851c08fcd10bad4b186495ed9f8498fcc9cf25f660580bbc6b23f80",
+    "published-evidence/SHA256SUMS": "8cb39a9bcdccc0d0a01d883d85cada217e73693eab09a5a186ace91f54d73795"
+  },
+  "target_delta_review": "Independent reviewer confirmed the two upstream additions do not change review rules, Qwen21 runtime/configuration or the validity of the collected evidence; score remains 83.",
+  "reviewed_content_note": "Hashes identify the reviewed pre-publication content. Subsequent publication changes only update target metadata, add this review record and replace the planned artifact link with an immutable commit link."
+}

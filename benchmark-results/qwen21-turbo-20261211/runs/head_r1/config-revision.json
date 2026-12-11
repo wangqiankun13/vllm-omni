@@ -1,0 +1,9 @@
+{
+  "revision": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+  "serve_args": {
+    "max-num-seqs": 1,
+    "no-enable-cuda-graph-decode": true,
+    "vae-fast-path": "channels_last",
+    "diffusion-attention-backend": "FLASH_ATTN"
+  }
+}

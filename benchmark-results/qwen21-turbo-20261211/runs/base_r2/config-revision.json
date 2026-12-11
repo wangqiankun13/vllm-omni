@@ -1,0 +1,9 @@
+{
+  "revision": "da386ddd4ff305a6338dbe070acd82c567bf4268",
+  "serve_args": {
+    "max-num-seqs": 1,
+    "no-enable-cuda-graph-decode": true,
+    "vae-use-tiling": true,
+    "enable-diffusion-pipeline-profiler": true
+  }
+}

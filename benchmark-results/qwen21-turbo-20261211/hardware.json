@@ -1,0 +1,56 @@
+[
+  {
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "total_mib": 143771.0,
+    "capability": [
+      9,
+      0
+    ],
+    "driver": "570.133.20",
+    "versions": {
+      "torch": "2.14.0+cu132",
+      "vllm": "0.35.0",
+      "diffusers": "0.42.1",
+      "transformers": "5.22.0",
+      "flashinfer-python": "0.7.6.post1",
+      "triton": "3.8.0"
+    }
+  },
+  {
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "total_mib": 143771.0,
+    "capability": [
+      9,
+      0
+    ],
+    "driver": "570.133.20",
+    "versions": {
+      "torch": "2.14.0+cu132",
+      "vllm": "0.35.0",
+      "diffusers": "0.42.1",
+      "transformers": "5.22.0",
+      "flashinfer-python": "0.7.6.post1",
+      "triton": "3.8.0"
+    }
+  },
+  {
+    "gpu": "0",
+    "gpu_name": "NVIDIA L20X",
+    "total_mib": 143771.0,
+    "capability": [
+      9,
+      0
+    ],
+    "driver": "570.133.20",
+    "versions": {
+      "torch": "2.14.0+cu132",
+      "vllm": "0.35.0",
+      "diffusers": "0.42.1",
+      "transformers": "5.22.0",
+      "flashinfer-python": "0.7.6.post1",
+      "triton": "3.8.0"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "vllm": "0.35.0",
+  "commit": "g4cc0dd4cb",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "cudnn": 92501,
+  "device": "NVIDIA L20X",
+  "capability": [
+    9,
+    0
+  ],
+  "conv_shape": [
+    1,
+    8,
+    64,
+    64
+  ],
+  "lmcache": "not used by this diffusion workload; optional connector ABI check omitted",
+  "fa3_module": "<ARTIFACT_DIR>/fa3-candidate/fa3_fwd_interface.py",
+  "fa3_binding": "fa3_fwd_interface.flash_attn_func",
+  "vllm_fa_version": 3
+}

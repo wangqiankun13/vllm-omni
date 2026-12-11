@@ -1,0 +1,37 @@
+{
+  "lease": "lease-20261211T072556Z",
+  "monitor_sha256": "280d16d77a12bcc3fc9658fa9770b9a2ce3e58f4462ff13dd488d5166781577b",
+  "first_failure": 1796976777.2257931,
+  "last_clean_sample": 1796976776.2229614,
+  "review": "Independent read-only review approved only the four completed pre-incident windows; failed core_r2 startup is excluded",
+  "accepted_runs": {
+    "base_r1": {
+      "start": 1796974009.7823367,
+      "end": 1796974728.198456,
+      "source_commit": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+      "monitor_samples": 702,
+      "max_monitor_gap_s": 1.6451911926269531
+    },
+    "core_r1": {
+      "start": 1796974728.762923,
+      "end": 1796975365.340297,
+      "source_commit": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+      "monitor_samples": 622,
+      "max_monitor_gap_s": 2.0548272132873535
+    },
+    "head_r1": {
+      "start": 1796975365.9645529,
+      "end": 1796976010.311307,
+      "source_commit": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+      "monitor_samples": 624,
+      "max_monitor_gap_s": 3.4192187786102295
+    },
+    "head_r2": {
+      "start": 1796976012.4108016,
+      "end": 1796976724.539351,
+      "source_commit": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+      "monitor_samples": 693,
+      "max_monitor_gap_s": 2.0096471309661865
+    }
+  }
+}

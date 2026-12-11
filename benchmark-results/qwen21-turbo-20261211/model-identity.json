@@ -1,0 +1,59 @@
+{
+  "path": "<MODEL_DIR>",
+  "resolved_path": "<MODEL_DIR>",
+  "configs": {
+    "model_index.json": {
+      "sha256": "97e2febeb19d93cb41fa44807cde8bd42757950b5dffeacdb0331fb2d390cf20",
+      "resolved_path": "<MODEL_DIR>/model_index.json"
+    },
+    "transformer/config.json": {
+      "sha256": "2c567038ca190824728844b8d06d94ae02360e668707afd9734e789a7eb58ce3",
+      "resolved_path": "<MODEL_DIR>/transformer/config.json"
+    },
+    "vae/config.json": {
+      "sha256": "42bfdec412459bbb7bc38a0617ab70edcfc873f84ec47e0c7d01c53ba09885a5",
+      "resolved_path": "<MODEL_DIR>/vae/config.json"
+    },
+    "scheduler/scheduler_config.json": {
+      "sha256": "16c948c71f9152a34cce6e3a2f309e97ad2dca32beecbe5e2fd3a7925b7eb4bb",
+      "resolved_path": "<MODEL_DIR>/scheduler/scheduler_config.json"
+    },
+    "text_encoder/config.json": {
+      "sha256": "89050cba6b66c4f68f52305b54fc37efe28d95232246b94aa8dc0cfa36f3b734",
+      "resolved_path": "<MODEL_DIR>/text_encoder/config.json"
+    }
+  },
+  "weight_download_provenance": [
+    {
+      "file": "text_encoder/model.safetensors",
+      "bytes": 17534340584,
+      "download_hf_revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+      "download_etag": "a1eee8233f3063466dd3b06e857b0a2cf13a77c543908374771d51a546beb2e0",
+      "fingerprint_source": "Existing Hugging Face local download metadata; full weight bytes were not rehashed during the timed comparison"
+    },
+    {
+      "file": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+      "bytes": 9968332504,
+      "download_hf_revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+      "download_etag": "6cccd922767f01694461bdcf1f34ea7b771f3442e4d5e338ea9aa55277431cc0",
+      "fingerprint_source": "Existing Hugging Face local download metadata; full weight bytes were not rehashed during the timed comparison"
+    },
+    {
+      "file": "transformer/diffusion_pytorch_model-00002-of-00002.safetensors",
+      "bytes": 4261951904,
+      "download_hf_revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+      "download_etag": "69f53ebb063d2f606bdaff7e22e0e2144f28d978d73dc75e6e4293fc5982eab5",
+      "fingerprint_source": "Existing Hugging Face local download metadata; full weight bytes were not rehashed during the timed comparison"
+    },
+    {
+      "file": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 675508656,
+      "download_hf_revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+      "download_etag": "71879ffd5321e6d10c3c87513e2b474b1252efa7f3dec2969214a9bf06a6dd5c",
+      "fingerprint_source": "Existing Hugging Face local download metadata; full weight bytes were not rehashed during the timed comparison"
+    }
+  ],
+  "hf_download_revisions": [
+    "fc13ba1986fcb905854dc8de2f52eee395f49b5b"
+  ]
+}

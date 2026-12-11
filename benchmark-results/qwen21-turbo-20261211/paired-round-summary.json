@@ -1,0 +1,114 @@
+[
+  {
+    "round": 1,
+    "case": "t2i_c1",
+    "gpu": "0",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.8124920082809961,
+      "core": 0.9590645707759327,
+      "head": 0.9866688298986099
+    },
+    "core_vs_base_pct": 18.039877438923103,
+    "head_vs_base_pct": 21.437358133050786,
+    "head_vs_core_pct": 2.8782482393593156
+  },
+  {
+    "round": 1,
+    "case": "edit_c1",
+    "gpu": "0",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.6220262361090814,
+      "core": 0.7231586551523812,
+      "head": 0.7362113424481028
+    },
+    "core_vs_base_pct": 16.258545568094785,
+    "head_vs_base_pct": 18.356959837140607,
+    "head_vs_core_pct": 1.8049548605583832
+  },
+  {
+    "round": 1,
+    "case": "t2i_c8",
+    "gpu": "0",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.834223301667613,
+      "core": 0.9954401076297249,
+      "head": 1.0263525470255785
+    },
+    "core_vs_base_pct": 19.325377946149345,
+    "head_vs_base_pct": 23.03091330269713,
+    "head_vs_core_pct": 3.1054042487257405
+  },
+  {
+    "round": 1,
+    "case": "edit_c8",
+    "gpu": "0",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.6501306213091187,
+      "core": 0.7606711714682061,
+      "head": 0.776868871169675
+    },
+    "core_vs_base_pct": 17.002821669359335,
+    "head_vs_base_pct": 19.494274797478873,
+    "head_vs_core_pct": 2.1293957637706917
+  },
+  {
+    "round": 2,
+    "case": "t2i_c1",
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.7858966917831718,
+      "core": 0.9409644320086219,
+      "head": 0.9493524779279925
+    },
+    "core_vs_base_pct": 19.731313523359773,
+    "head_vs_base_pct": 20.798635221882055,
+    "head_vs_core_pct": 0.8914307102410923
+  },
+  {
+    "round": 2,
+    "case": "edit_c1",
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.60925276405595,
+      "core": 0.7080314720429299,
+      "head": 0.7077055432219257
+    },
+    "core_vs_base_pct": 16.213091481011112,
+    "head_vs_base_pct": 16.159594994785188,
+    "head_vs_core_pct": -0.04603309794461996
+  },
+  {
+    "round": 2,
+    "case": "t2i_c8",
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.8119496244287355,
+      "core": 0.9656439025227126,
+      "head": 0.9901846465134057
+    },
+    "core_vs_base_pct": 18.92904109686755,
+    "head_vs_base_pct": 21.951487718227746,
+    "head_vs_core_pct": 2.5413865221518117
+  },
+  {
+    "round": 2,
+    "case": "edit_c8",
+    "gpu": "3",
+    "gpu_name": "NVIDIA L20X",
+    "throughput": {
+      "base": 0.6308980054673125,
+      "core": 0.7464239409107789,
+      "head": 0.7558255767621261
+    },
+    "core_vs_base_pct": 18.311348972786057,
+    "head_vs_base_pct": 19.801547985918667,
+    "head_vs_core_pct": 1.2595571144027762
+  }
+]

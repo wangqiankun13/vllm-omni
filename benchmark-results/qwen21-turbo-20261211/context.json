@@ -1,0 +1,43 @@
+{
+  "pr": "https://github.com/vllm-project/vllm-omni/pull/12036",
+  "branch": "perf/qwen21-turbo-vae-fa3-20261211",
+  "revisions": {
+    "base": "da386ddd4ff305a6338dbe070acd82c567bf4268",
+    "core": "cfe63d3c8acc04c9900fbb3fca1b8404f8174cfe",
+    "head": "56ed6808cd852b6339e24f057b19977b20acc9a7"
+  },
+  "review_target": "c5805fe05acd7813421cfd3f7a886d1e0421367d",
+  "runtime_source_identical": true,
+  "runtime_source_commit": "56ed6808cd852b6339e24f057b19977b20acc9a7",
+  "configuration_source": "git show <revision>:tests/dfx/perf/tests/test_qwen_image_21_turbo_vllm_omni.json",
+  "round_order": [
+    "base_r1",
+    "core_r1",
+    "head_r1",
+    "head_r2",
+    "core_r2",
+    "base_r2"
+  ],
+  "fa3_dependency": "fa3-fwd==0.0.3, provided in every profile via same private PYTHONPATH",
+  "model_path": "<MODEL_DIR>",
+  "reference_image_sha256": "a9caf201fa435909a4cef8d32fa53cce260275cfe73f9c9dd63880c8e9a3239a",
+  "changed_files": [
+    "recipes/Qwen/Qwen-Image-2.1.md",
+    "tests/dfx/perf/tests/test_qwen_image_21_turbo_vllm_omni.json"
+  ],
+  "comparison_design": "Two paired rounds. Every before/after comparison within a round uses one physical GPU. On resumption, a distinct completed head repeat on the allocated GPU is reused if available; otherwise head is rerun there before core/main.",
+  "original_gpu_specific_queue_cancelled": "f0e3b230; no work executed under that queued request",
+  "benchmark_tokenizer": {
+    "model": "gpt2",
+    "local_cache_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "extra_validation_runs": [
+    "extra-repeat/head_r2"
+  ],
+  "round2_resume_selection": {
+    "gpu": 3,
+    "reused_head_from": "head_r2",
+    "fresh_head_required": false,
+    "timestamp": "20261211T094549Z"
+  }
+}

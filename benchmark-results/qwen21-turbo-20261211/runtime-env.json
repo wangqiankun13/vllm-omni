@@ -1,0 +1,41 @@
+{
+  "source": "Live second-round head benchmark server /proc environment; allowlisted keys only",
+  "command": [
+    "<REPO>/.venv/bin/python",
+    "-m",
+    "vllm_omni.entrypoints.cli.main",
+    "serve",
+    "<MODEL_DIR>",
+    "--omni",
+    "--served-model-name",
+    "Qwen/Qwen-Image-2.1-Turbo",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18161",
+    "--stage-init-timeout",
+    "600",
+    "--init-timeout",
+    "900",
+    "--max-num-seqs",
+    "1",
+    "--no-enable-cuda-graph-decode",
+    "--vae-fast-path",
+    "channels_last",
+    "--diffusion-attention-backend",
+    "FLASH_ATTN"
+  ],
+  "values": {
+    "CUDA_VISIBLE_DEVICES": "3",
+    "PYTHONPATH": "<ARTIFACT_DIR>/fa3-candidate:<REPO>",
+    "LD_LIBRARY_PATH": "<ARTIFACT_DIR>/cuda-compat/usr/local/cuda-13.2/compat:<ARTIFACT_DIR>/cudnn/nvidia/cudnn/lib:<ARTIFACT_DIR>/cuda-compat/usr/local/cuda-13.2/compat:<ARTIFACT_DIR>/cudnn/nvidia/cudnn/lib:",
+    "LD_PRELOAD": "<ARTIFACT_DIR>/cudnn/nvidia/cudnn/lib/libcudnn.so.9 <ARTIFACT_DIR>/cudnn/nvidia/cudnn/lib/libcudnn.so.9 ",
+    "CUDA_HOME": "/usr/local/cuda",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TORCH_EXTENSIONS_DIR": "<CACHE_DIR>/torch-extensions",
+    "TRITON_CACHE_DIR": "<CACHE_DIR>/triton",
+    "FLASHINFER_WORKSPACE_BASE": "<CACHE_DIR>/flashinfer"
+  },
+  "inactive_experiment_hooks": {}
+}
