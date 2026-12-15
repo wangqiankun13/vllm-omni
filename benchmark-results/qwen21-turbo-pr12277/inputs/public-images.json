@@ -1,0 +1,153 @@
+{
+  "commit": "cad7d7659d8184b47227f7fa24d73084acb0cc02",
+  "directory": "benchmark-results/qwen21-turbo-20261211",
+  "reference": "reference.png",
+  "reference_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/reference.png",
+  "reference_sha256": "a9caf201fa435909a4cef8d32fa53cce260275cfe73f9c9dd63880c8e9a3239a",
+  "samples": [
+    {
+      "request": "quality-requests/sample-0.json",
+      "file": "images/head/sample-0.png",
+      "seed": 42,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-0.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-0.png",
+      "png_sha256": "6e43e7aef0d7f52d2bfb42cf03078c979fc6a98aebe1b1f93e44ced787bcba9d",
+      "rgba_sha256": "6ceffdd95c690fc062db6208a2e64c63b588be3abf829c2433c070063ea45ab6"
+    },
+    {
+      "request": "quality-requests/sample-1.json",
+      "file": "images/head/sample-1.png",
+      "seed": 43,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-1.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-1.png",
+      "png_sha256": "4a5cd9c8f63f93ab2434b0b68b2284454a7f68592f8ce172e8d54a8ca6598a42",
+      "rgba_sha256": "f5e01a76accddf29f1e9228732cd112d59defb2f6b54ffc1275ba13ff18e0a54"
+    },
+    {
+      "request": "quality-requests/sample-2.json",
+      "file": "images/head/sample-2.png",
+      "seed": 44,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-2.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-2.png",
+      "png_sha256": "eb0a75391963a767ed68a7aa5dea24d7bf3ad4dd099e3dfb73841bb53159dae1",
+      "rgba_sha256": "1ecf3b44c62fe8df35a9129d883db31d202df716032c7e1ca2f959167e3b4891"
+    },
+    {
+      "request": "quality-requests/sample-3.json",
+      "file": "images/head/sample-3.png",
+      "seed": 45,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-3.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-3.png",
+      "png_sha256": "e08a1e716daad8a15878aae11ae9e58c297f456cfb3e509b803f3cc5ba4d900b",
+      "rgba_sha256": "0ffe7e1748807571deaaf21c21c7150ed71fd5048eebad56ce450d6983838c78"
+    },
+    {
+      "request": "quality-requests/sample-4.json",
+      "file": "images/head/sample-4.png",
+      "seed": 46,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-4.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-4.png",
+      "png_sha256": "ba3d3c028ab31e2587fecb7fda66f7cc2da0f275c0c0a8e46a3d9540a6d880a6",
+      "rgba_sha256": "0c80b6f19be7084f1a7bced077e9b23b3e8724b1e36c1e77e16aca1e34c675da"
+    },
+    {
+      "request": "quality-requests/sample-5.json",
+      "file": "images/head/sample-5.png",
+      "seed": 47,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-5.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-5.png",
+      "png_sha256": "8c4c2c75933a9dba155ee0a048c627526c7b3d21c3bc3b56e675273b300fd4a0",
+      "rgba_sha256": "18b81211b5287c9e42e64c024307d83286c54eb0d242acf5a18e24054d220597"
+    },
+    {
+      "request": "quality-requests/sample-6.json",
+      "file": "images/head/sample-6.png",
+      "seed": 48,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-6.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-6.png",
+      "png_sha256": "e4c668ffe5ac702182323351d197422e73e2733f4cd57c486a9ce17df16603b1",
+      "rgba_sha256": "e9322e5d2e8a62a820a2d8c47bc7b52464b70a706d39098fe9e3288100ab25a9"
+    },
+    {
+      "request": "quality-requests/sample-7.json",
+      "file": "images/head/sample-7.png",
+      "seed": 49,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-7.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-7.png",
+      "png_sha256": "1e69e879c8ab6395d636a2514d97522edec2a2a70e06efd07b9e75c57ac14aee",
+      "rgba_sha256": "8381c48264f846ddbc23e3260b9289187c3fe689b224cb3ced6d2b766156ad9f"
+    },
+    {
+      "request": "quality-requests/sample-8.json",
+      "file": "images/head/sample-8.png",
+      "seed": 50,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-8.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-8.png",
+      "png_sha256": "69e1d9f748ea6c0a25e167c8b4c9dff42e3709bed33fe8ff2282aece5a668076",
+      "rgba_sha256": "168fd87c629657e8fe3c96e44c48a43c12dd8730eb401086051e4339ebbb7b10"
+    },
+    {
+      "request": "quality-requests/sample-9.json",
+      "file": "images/head/sample-9.png",
+      "seed": 51,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-9.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-9.png",
+      "png_sha256": "ce38b826a5cd508fa3c37268f670fcb780d74d25c66dcfb3342d9b92ece73a03",
+      "rgba_sha256": "a23af5bb71bbab5d87cea6883a8184078ee17ab300765f8dd76eb1aeb3a9763f"
+    },
+    {
+      "request": "quality-requests/sample-10.json",
+      "file": "images/head/sample-10.png",
+      "seed": 52,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-10.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-10.png",
+      "png_sha256": "caef9789ab33c80684cbf5a79d2582457ea1427e8c26119d7791db63ae917660",
+      "rgba_sha256": "20061e75fef146e534d9b14f1a7d0c4fe095789ca8981b0da931ed8fe52fbc62"
+    },
+    {
+      "request": "quality-requests/sample-11.json",
+      "file": "images/head/sample-11.png",
+      "seed": 53,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-11.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-11.png",
+      "png_sha256": "8ecaf90f371729d2861c3a6b368f4420cb19d23bdd661c115ab0a30125e814de",
+      "rgba_sha256": "aec9b22fb62c6efb2291cb7d5f19e25a838b5f9fcf1f59b28d2a513d25b10ed2"
+    },
+    {
+      "request": "quality-requests/sample-12.json",
+      "file": "images/head/sample-12.png",
+      "seed": 54,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-12.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-12.png",
+      "png_sha256": "afeef3a43055f6e8e29ab31d74452bf14943c93f665b9c4a8de8bafb230ec0bd",
+      "rgba_sha256": "f52f524dac0f21f62183e92d122b4e4ca995e378c354cca8f09d64b8bb97f914"
+    },
+    {
+      "request": "quality-requests/sample-13.json",
+      "file": "images/head/sample-13.png",
+      "seed": 55,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-13.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-13.png",
+      "png_sha256": "e8901fa81da439a540ffdd8f18dcf5803a259d776a664235df3959bf83084621",
+      "rgba_sha256": "2af5a26b53a14cc4c2414d72dee8a84449004eea0d33832fd2481517990e0304"
+    },
+    {
+      "request": "quality-requests/sample-14.json",
+      "file": "images/head/sample-14.png",
+      "seed": 56,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-14.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-14.png",
+      "png_sha256": "4756e9528c81df3a79bf0cc3a56af72b407134424369a45cd355f88bb6fef2c6",
+      "rgba_sha256": "9471d3dc8be0a71b4662d70b4cf8e8ab3cd1223721be208ca814edfe766d59cf"
+    },
+    {
+      "request": "quality-requests/sample-15.json",
+      "file": "images/head/sample-15.png",
+      "seed": 57,
+      "request_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/quality-requests/sample-15.json",
+      "png_url": "https://github.com/wangqiankun13/vllm-omni/blob/cad7d7659d8184b47227f7fa24d73084acb0cc02/benchmark-results/qwen21-turbo-20261211/images/head/sample-15.png",
+      "png_sha256": "26437393e2a23a3fb58d07bc6a87c257498f4fdbcea46ec3097f56b967b555c9",
+      "rgba_sha256": "e01a05617fedc04e70dcec11d2a12c72902971b3aacb045abf75277edb267db6"
+    }
+  ]
+}

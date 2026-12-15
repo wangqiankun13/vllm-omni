@@ -1,0 +1,12 @@
+{
+  "experiment": "A",
+  "run": "rope-1",
+  "variant": "rope",
+  "start_utc": "2026-12-14T09:11:12.547782+00:00",
+  "end_utc": "2026-12-14T09:21:38.389486+00:00",
+  "completed": 360,
+  "seconds": 413.3322196993977,
+  "images_per_second": 0.8709700885689861,
+  "peak_gib": 35.15338134765625,
+  "output_count": 64
+}

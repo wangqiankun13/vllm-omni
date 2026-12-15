@@ -1,0 +1,245 @@
+{
+  "pr": 12277,
+  "merge_base": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+  "head": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+  "previous": "9afc45c137a526bc3c5aae114cf62947b17d8f29",
+  "model": "Qwen/Qwen-Image-2.1-Turbo",
+  "checkpoint": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+  "config_sha256": {
+    "model_index.json": "97e2febeb19d93cb41fa44807cde8bd42757950b5dffeacdb0331fb2d390cf20",
+    "transformer/config.json": "2c567038ca190824728844b8d06d94ae02360e668707afd9734e789a7eb58ce3",
+    "vae/config.json": "42bfdec412459bbb7bc38a0617ab70edcfc873f84ec47e0c7d01c53ba09885a5",
+    "scheduler/scheduler_config.json": "16c948c71f9152a34cce6e3a2f309e97ad2dca32beecbe5e2fd3a7925b7eb4bb",
+    "text_encoder/config.json": "89050cba6b66c4f68f52305b54fc37efe28d95232246b94aa8dc0cfa36f3b734"
+  },
+  "tokenizer": "gpt2",
+  "tokenizer_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "hardware_and_packages": {
+    "gpu_name": "NVIDIA L20X",
+    "total_mib": 143771.0,
+    "capability": [
+      9,
+      0
+    ],
+    "driver": "570.133.20",
+    "versions": {
+      "torch": "2.14.0+cu132",
+      "vllm": "0.35.0",
+      "diffusers": "0.42.1",
+      "transformers": "5.22.0",
+      "flashinfer-python": "0.7.6.post1",
+      "triton": "3.8.0"
+    }
+  },
+  "steps": 8,
+  "precision": "BF16",
+  "cfg": 1,
+  "same_device_within_experiment": true,
+  "sources": {
+    "A": {
+      "base": {
+        "qwen_image_21_transformer.py": {
+          "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+          "sha256": "70e3b6dd43a68720b9300eac196fd712820019dd66b95b7eb1d75cd0f94f3a24",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+          "sha256": "55ee1b9d1ea1eba49dfeedcec0c8a952fe2c4d546e0fb51a249bd6e02c601cac",
+          "verification": "unmodified merge-base pipeline"
+        }
+      },
+      "rope": {
+        "qwen_image_21_transformer.py": {
+          "commit": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+          "sha256": "6edc426530d232c336c55d238776f7e849e631cf9d24c59cec745c23bb488365",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+          "sha256": "55ee1b9d1ea1eba49dfeedcec0c8a952fe2c4d546e0fb51a249bd6e02c601cac",
+          "verification": "unmodified merge-base pipeline"
+        }
+      }
+    },
+    "B": {
+      "head": {
+        "qwen_image_21_transformer.py": {
+          "commit": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+          "sha256": "6edc426530d232c336c55d238776f7e849e631cf9d24c59cec745c23bb488365",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+          "sha256": "55cf2d3b765bbe8b03565ba17b84da1869090dcae3750249bd507bef59a1b9c9",
+          "verification": "import digest and byte-identical driver snapshot"
+        }
+      },
+      "previous": {
+        "qwen_image_21_transformer.py": {
+          "commit": "9afc45c137a526bc3c5aae114cf62947b17d8f29",
+          "sha256": "06f50e7aa4f4e40e81193febe4d1167b05eb8f47ca57de6ff0a1897629e27eec",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "9afc45c137a526bc3c5aae114cf62947b17d8f29",
+          "sha256": "55cf2d3b765bbe8b03565ba17b84da1869090dcae3750249bd507bef59a1b9c9",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "decode_qkv.py": {
+          "commit": "9afc45c137a526bc3c5aae114cf62947b17d8f29",
+          "sha256": "84c4b2c884007e19260be152dbb68c3a59f5de8f2fe9aac48a9e2025a0f4a359",
+          "verification": "import digest and byte-identical driver snapshot"
+        }
+      }
+    },
+    "C": {
+      "base": {
+        "qwen_image_21_transformer.py": {
+          "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+          "sha256": "70e3b6dd43a68720b9300eac196fd712820019dd66b95b7eb1d75cd0f94f3a24",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+          "sha256": "55ee1b9d1ea1eba49dfeedcec0c8a952fe2c4d546e0fb51a249bd6e02c601cac",
+          "verification": "import digest and byte-identical driver snapshot"
+        }
+      },
+      "head": {
+        "qwen_image_21_transformer.py": {
+          "commit": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+          "sha256": "6edc426530d232c336c55d238776f7e849e631cf9d24c59cec745c23bb488365",
+          "verification": "import digest and byte-identical driver snapshot"
+        },
+        "pipeline_qwen_image_21.py": {
+          "commit": "5718ca05ec332a590a8d4ec810a1bd9b11abd9e4",
+          "sha256": "55cf2d3b765bbe8b03565ba17b84da1869090dcae3750249bd507bef59a1b9c9",
+          "verification": "import digest and byte-identical driver snapshot"
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "experiment": "A",
+      "run": "base-1",
+      "variant": "base",
+      "start_utc": "2026-12-14T09:00:47.441480+00:00",
+      "end_utc": "2026-12-14T09:11:12.155354+00:00",
+      "completed": 360,
+      "seconds": 417.638688236475,
+      "images_per_second": 0.861989107187697,
+      "peak_gib": 35.13970947265625,
+      "output_count": 64
+    },
+    {
+      "experiment": "A",
+      "run": "rope-1",
+      "variant": "rope",
+      "start_utc": "2026-12-14T09:11:12.547782+00:00",
+      "end_utc": "2026-12-14T09:21:38.389486+00:00",
+      "completed": 360,
+      "seconds": 413.3322196993977,
+      "images_per_second": 0.8709700885689861,
+      "peak_gib": 35.15338134765625,
+      "output_count": 64
+    },
+    {
+      "experiment": "A",
+      "run": "rope-2",
+      "variant": "rope",
+      "start_utc": "2026-12-14T09:21:38.775941+00:00",
+      "end_utc": "2026-12-14T09:32:00.554563+00:00",
+      "completed": 360,
+      "seconds": 413.3853194285184,
+      "images_per_second": 0.8708582116502817,
+      "peak_gib": 35.15142822265625,
+      "output_count": 64
+    },
+    {
+      "experiment": "A",
+      "run": "base-2",
+      "variant": "base",
+      "start_utc": "2026-12-14T09:32:00.948908+00:00",
+      "end_utc": "2026-12-14T09:42:36.809366+00:00",
+      "completed": 360,
+      "seconds": 426.9084001798183,
+      "images_per_second": 0.84327223321997,
+      "peak_gib": 35.13970947265625,
+      "output_count": 64
+    },
+    {
+      "experiment": "B",
+      "run": "head",
+      "variant": "head",
+      "start_utc": "2026-12-15T03:01:41.215870+00:00",
+      "end_utc": "2026-12-15T03:12:21.287720+00:00",
+      "completed": 360,
+      "seconds": 402.9161209203303,
+      "images_per_second": 0.8934862153881994,
+      "peak_gib": 35.14947509765625,
+      "output_count": 64
+    },
+    {
+      "experiment": "B",
+      "run": "previous",
+      "variant": "previous",
+      "start_utc": "2026-12-15T03:12:21.721912+00:00",
+      "end_utc": "2026-12-15T03:22:58.199622+00:00",
+      "completed": 360,
+      "seconds": 397.4583021886647,
+      "images_per_second": 0.905755391238792,
+      "peak_gib": 35.14947509765625,
+      "output_count": 64
+    },
+    {
+      "experiment": "C",
+      "run": "base-1",
+      "variant": "base",
+      "start_utc": "2026-12-15T06:58:11.827080+00:00",
+      "end_utc": "2026-12-15T07:09:34.736892+00:00",
+      "completed": 360,
+      "seconds": 414.60432135872543,
+      "images_per_second": 0.868297751504909,
+      "peak_gib": 35.13970947265625,
+      "output_count": 64
+    },
+    {
+      "experiment": "C",
+      "run": "head-1",
+      "variant": "head",
+      "start_utc": "2026-12-15T07:09:35.136852+00:00",
+      "end_utc": "2026-12-15T07:19:47.489262+00:00",
+      "completed": 360,
+      "seconds": 407.61835352145135,
+      "images_per_second": 0.8831790739791961,
+      "peak_gib": 35.14947509765625,
+      "output_count": 64
+    },
+    {
+      "experiment": "C",
+      "run": "head-2",
+      "variant": "head",
+      "start_utc": "2026-12-15T07:19:47.934284+00:00",
+      "end_utc": "2026-12-15T07:30:06.138771+00:00",
+      "completed": 360,
+      "seconds": 407.35732907243073,
+      "images_per_second": 0.8837449931727869,
+      "peak_gib": 35.14947509765625,
+      "output_count": 64
+    },
+    {
+      "experiment": "C",
+      "run": "base-2",
+      "variant": "base",
+      "start_utc": "2026-12-15T07:30:06.615467+00:00",
+      "end_utc": "2026-12-15T07:40:42.594727+00:00",
+      "completed": 360,
+      "seconds": 414.29981429874897,
+      "images_per_second": 0.868935943428655,
+      "peak_gib": 35.13970947265625,
+      "output_count": 64
+    }
+  ]
+}

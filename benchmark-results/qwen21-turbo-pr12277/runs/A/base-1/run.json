@@ -1,0 +1,12 @@
+{
+  "experiment": "A",
+  "run": "base-1",
+  "variant": "base",
+  "start_utc": "2026-12-14T09:00:47.441480+00:00",
+  "end_utc": "2026-12-14T09:11:12.155354+00:00",
+  "completed": 360,
+  "seconds": 417.638688236475,
+  "images_per_second": 0.861989107187697,
+  "peak_gib": 35.13970947265625,
+  "output_count": 64
+}

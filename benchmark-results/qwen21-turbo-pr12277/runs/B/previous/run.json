@@ -1,0 +1,12 @@
+{
+  "experiment": "B",
+  "run": "previous",
+  "variant": "previous",
+  "start_utc": "2026-12-15T03:12:21.721912+00:00",
+  "end_utc": "2026-12-15T03:22:58.199622+00:00",
+  "completed": 360,
+  "seconds": 397.4583021886647,
+  "images_per_second": 0.905755391238792,
+  "peak_gib": 35.14947509765625,
+  "output_count": 64
+}

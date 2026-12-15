@@ -1,0 +1,962 @@
+{
+  "serial-0": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 42,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-0.json",
+    "reference": null
+  },
+  "serial-1": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 43,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-1.json",
+    "reference": "reference.png"
+  },
+  "serial-2": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 44,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-2.json",
+    "reference": null
+  },
+  "serial-3": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 45,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-3.json",
+    "reference": "reference.png"
+  },
+  "serial-4": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 46,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-4.json",
+    "reference": null
+  },
+  "serial-5": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 47,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-5.json",
+    "reference": "reference.png"
+  },
+  "serial-6": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 48,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-6.json",
+    "reference": null
+  },
+  "serial-7": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 49,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-7.json",
+    "reference": "reference.png"
+  },
+  "serial-8": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 50,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-8.json",
+    "reference": null
+  },
+  "serial-9": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 51,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-9.json",
+    "reference": "reference.png"
+  },
+  "serial-10": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 52,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-10.json",
+    "reference": null
+  },
+  "serial-11": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 53,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-11.json",
+    "reference": "reference.png"
+  },
+  "serial-12": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 54,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-12.json",
+    "reference": null
+  },
+  "serial-13": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 55,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-13.json",
+    "reference": "reference.png"
+  },
+  "serial-14": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 56,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-14.json",
+    "reference": null
+  },
+  "serial-15": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 57,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-15.json",
+    "reference": "reference.png"
+  },
+  "repeat-0": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 42,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-0.json",
+    "reference": null
+  },
+  "repeat-1": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 43,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-1.json",
+    "reference": "reference.png"
+  },
+  "repeat-2": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 44,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-2.json",
+    "reference": null
+  },
+  "repeat-3": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 45,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-3.json",
+    "reference": "reference.png"
+  },
+  "repeat-4": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 46,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-4.json",
+    "reference": null
+  },
+  "repeat-5": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 47,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-5.json",
+    "reference": "reference.png"
+  },
+  "repeat-6": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 48,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-6.json",
+    "reference": null
+  },
+  "repeat-7": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 49,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-7.json",
+    "reference": "reference.png"
+  },
+  "repeat-8": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 50,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-8.json",
+    "reference": null
+  },
+  "repeat-9": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 51,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-9.json",
+    "reference": "reference.png"
+  },
+  "repeat-10": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 52,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-10.json",
+    "reference": null
+  },
+  "repeat-11": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 53,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-11.json",
+    "reference": "reference.png"
+  },
+  "repeat-12": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 54,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-12.json",
+    "reference": null
+  },
+  "repeat-13": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 55,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-13.json",
+    "reference": "reference.png"
+  },
+  "repeat-14": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 56,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-14.json",
+    "reference": null
+  },
+  "repeat-15": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 57,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-15.json",
+    "reference": "reference.png"
+  },
+  "concurrent-0": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 42,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-0.json",
+    "reference": null
+  },
+  "concurrent-1": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 43,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-1.json",
+    "reference": "reference.png"
+  },
+  "concurrent-2": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 44,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-2.json",
+    "reference": null
+  },
+  "concurrent-3": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 45,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-3.json",
+    "reference": "reference.png"
+  },
+  "concurrent-4": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 46,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-4.json",
+    "reference": null
+  },
+  "concurrent-5": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 47,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-5.json",
+    "reference": "reference.png"
+  },
+  "concurrent-6": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 48,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-6.json",
+    "reference": null
+  },
+  "concurrent-7": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 49,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-7.json",
+    "reference": "reference.png"
+  },
+  "concurrent-8": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 50,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-8.json",
+    "reference": null
+  },
+  "concurrent-9": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 51,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-9.json",
+    "reference": "reference.png"
+  },
+  "concurrent-10": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 52,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-10.json",
+    "reference": null
+  },
+  "concurrent-11": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 53,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-11.json",
+    "reference": "reference.png"
+  },
+  "concurrent-12": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 54,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-12.json",
+    "reference": null
+  },
+  "concurrent-13": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 55,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-13.json",
+    "reference": "reference.png"
+  },
+  "concurrent-14": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 56,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-14.json",
+    "reference": null
+  },
+  "concurrent-15": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 57,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-15.json",
+    "reference": "reference.png"
+  },
+  "concurrent-16": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 42,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-0.json",
+    "reference": null
+  },
+  "concurrent-17": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 43,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-1.json",
+    "reference": "reference.png"
+  },
+  "concurrent-18": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 44,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-2.json",
+    "reference": null
+  },
+  "concurrent-19": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 45,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-3.json",
+    "reference": "reference.png"
+  },
+  "concurrent-20": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 46,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-4.json",
+    "reference": null
+  },
+  "concurrent-21": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 47,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-5.json",
+    "reference": "reference.png"
+  },
+  "concurrent-22": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 48,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-6.json",
+    "reference": null
+  },
+  "concurrent-23": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 49,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-7.json",
+    "reference": "reference.png"
+  },
+  "concurrent-24": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 50,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-8.json",
+    "reference": null
+  },
+  "concurrent-25": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 51,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-9.json",
+    "reference": "reference.png"
+  },
+  "concurrent-26": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 52,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-10.json",
+    "reference": null
+  },
+  "concurrent-27": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 53,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-11.json",
+    "reference": "reference.png"
+  },
+  "concurrent-28": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 54,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-12.json",
+    "reference": null
+  },
+  "concurrent-29": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 55,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-13.json",
+    "reference": "reference.png"
+  },
+  "concurrent-30": {
+    "kind": "t2i",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 56,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-14.json",
+    "reference": null
+  },
+  "concurrent-31": {
+    "kind": "edit",
+    "request": {
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "n": 1,
+      "size": "1024x1024",
+      "seed": 57,
+      "true_cfg_scale": 1.0,
+      "response_format": "b64_json",
+      "output_format": "png",
+      "generator_device": "cpu"
+    },
+    "public_request": "quality-requests/sample-15.json",
+    "reference": "reference.png"
+  }
+}
